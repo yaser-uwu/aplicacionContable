@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="aplicacionContable:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/aplicacionContable_jar</output-path>
+    <root id="archive" name="aplicacionContable.jar">
+      <element id="module-output" name="aplicacionContable" />
+    </root>
+  </artifact>
+</component>
